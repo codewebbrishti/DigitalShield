@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0A0F1E;
+  --color-navy-light: #1A2138;
+  --color-navy-lighter: #252F4A;
+  --color-navy-dark: #050811;
+
+  --color-electric: #00D4FF;
+  --color-electric-hover: #33DDFF;
+  --color-electric-dark: #009ACD;
+
+  --color-gold: #FFD700;
+  --color-gold-hover: #FFDF33;
+  --color-gold-dark: #CCAC00;
+
+  --color-danger: #FF3366;
+  --color-danger-dark: #CC0033;
+
+  --color-success: #00FF9D;
+  --color-success-dark: #00CC7A;
+
+  --font-family-sans: 'Inter', sans-serif;
+  --font-family-display: 'Chakra Petch', sans-serif;
+  --font-family-mono: 'Space Mono', monospace;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-navy);
+    color: #e2e8f0;
+    font-family: var(--font-family-sans);
+  }
+}
+
+.glass-panel {
+  background-color: rgba(26, 33, 56, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--color-navy-lighter);
+  box-shadow: 0 10px 15px -3px rgba(0,0,0,0.3), 0 4px 6px -4px rgba(0,0,0,0.2);
+}
+
+.text-glow {
+  text-shadow: 0 0 10px var(--color-electric), 0 0 20px var(--color-electric);
+}
+
+.box-glow {
+  box-shadow: 0 0 15px var(--color-electric), inset 0 0 10px rgba(0, 212, 255, 0.2);
+}
+
+.box-glow-danger {
+  box-shadow: 0 0 15px var(--color-danger);
+}
+
+.box-glow-gold {
+  box-shadow: 0 0 15px var(--color-gold);
+}
+
+/* Custom Scrollbar for a techy feel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-navy);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-navy-lighter);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-electric-dark);
+}

@@ -1,0 +1,26 @@
+# DigitalShield
+
+Digital Asset Protection Platform for Sports Media.
+
+## Overview
+DigitalShield is an enterprise-grade platform built to track and prevent unauthorized redistribution of high-value sports media assets across platforms like YouTube, Instagram, Telegram, and Twitter/X. It uses forensic watermarking and blockchain proof-of-ownership.
+
+## Key Features
+- **Dashboard**: Real-time violation detection feed, active violations, and revenue at risk.
+- **Asset Registry**: Track registered assets with forensic watermark IDs and Polygon blockchain hashes.
+- **Violation Tracker**: Detailed view of violations with similarity scores and takedown issuance.
+- **Revenue Impact**: Visualizations of estimated revenue loss over time.
+- **Alert Center**: Prioritized alerts for new violations.
+
+## Tech Stack
+- React + Vite
+- Tailwind CSS
+- Recharts
+- Lucide React
+
+## Running the App
+To run the application locally:
+```bash
+npm install
+npm run dev
+```
